@@ -1,0 +1,10 @@
+{
+  "name": "senzafronzoli",
+  "version": "1.0.0",
+  "description": "Toglie da interfacce e testi italiani l'aspetto «fatto con l'AI»: scanner dei segni e metodo a sette passate.",
+  "author": { "name": "Alessio Di Como", "url": "https://github.com/alessiodicomo" },
+  "homepage": "https://github.com/alessiodicomo/senzafronzoli",
+  "repository": "https://github.com/alessiodicomo/senzafronzoli",
+  "license": "MIT",
+  "keywords": ["design", "anti-slop", "italiano"]
+}

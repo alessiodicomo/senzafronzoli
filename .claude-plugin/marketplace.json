@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "senzafronzoli",
+  "description": "Toglie da interfacce e testi italiani l'aspetto «fatto con l'AI».",
+  "owner": { "name": "Alessio Di Como", "url": "https://github.com/alessiodicomo" },
+  "plugins": [
+    {
+      "name": "senzafronzoli",
+      "source": "./",
+      "description": "Trova gradienti viola, glow, emoji, maiuscoletto, frasi fatte italiane e ripulisce la schermata in sette passate, con una direzione presa dal prodotto.",
+      "version": "1.0.0",
+      "author": { "name": "Alessio Di Como" },
+      "keywords": ["design", "ui", "anti-slop", "copywriting", "italiano", "tailwind"],
+      "category": "design",
+      "strict": false
+    }
+  ]
+}
